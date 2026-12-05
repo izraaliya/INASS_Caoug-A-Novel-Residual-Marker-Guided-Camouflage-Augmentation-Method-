@@ -31,18 +31,6 @@ The experiments use the public **Enterprise Fraud Dataset** from Kaggle:
 
 The dataset is not redistributed in this repository. The notebook downloads it with `kagglehub`, or reads it from a local folder.
 
-## Repository structure
-
-```
-.
-├── caoug_experiments.ipynb   # every experiment of the article, from preprocessing to figures
-├── requirements.txt
-├── results/
-│   ├── config.json           # full configuration and run tag of the reported run
-│   ├── tables/               # every result table (CSV)
-│   └── figures/              # every figure (PNG and PDF)
-└── README.md
-```
 
 ## Installation
 
